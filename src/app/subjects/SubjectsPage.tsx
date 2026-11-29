@@ -60,6 +60,7 @@ const items: {
         name: 'Matematika G1F',
         code: 'BMETE94BG11',
         semester: 1,
+        href: '/subjects/G1F',
       },
       {
         name: 'Matematika G2F',
