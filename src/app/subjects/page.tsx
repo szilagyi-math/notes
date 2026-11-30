@@ -1,28 +1,16 @@
-import type { Metadata, NextPage } from 'next';
-
-import SubjectsPageLogic from './SubjectsPage';
+import type { Metadata } from 'next';
+import Link from 'next/link';
 
 export const metadata: Metadata = {
-  title: 'Tantárgyak | Szilágyi Brigitta weboldala',
-  description: `Itt megtalálhatóak a legfrissebb híreket, bejegyzéseket, és a főbb tantárgyakat.`,
-  keywords: [
-    'Szilágyi Brigitta',
-    'BME',
-    'Matematika',
-    'Oktatás',
-    'Analízis',
-    'Matematika G1',
-    'Matematika G2',
-    'Matematika G3',
-    'BMETE94BG01',
-    'BMETE94BG02',
-    'BMETE94BG03',
-    'BMETE94BG04',
-  ],
+  title: 'Kezdőlap | Szilágyi Brigitta weboldala',
+  alternates: { canonical: '/' },
 };
 
-const SubjectsPage: NextPage = () => {
-  return <SubjectsPageLogic />;
-};
-
-export default SubjectsPage;
+export default function SubjectsRedirect() {
+  return (
+    <>
+      <meta httpEquiv='refresh' content='0; url=/' />
+      <Link className='underline' href='/'>Tovább a kezdőlapra</Link>
+    </>
+  );
+}

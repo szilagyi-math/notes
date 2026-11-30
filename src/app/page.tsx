@@ -22,7 +22,7 @@ export const metadata: Metadata = {
 };
 
 const Home: NextPage = () => {
-  return <SubjectsPage home />;
+  return <SubjectsPage />;
 };
 
 export default Home;

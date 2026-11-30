@@ -1,5 +1,6 @@
 ---
 title: A halmazok számossága
+description: "Véges és végtelen számosságok, megszámlálhatóság, korlátok és ponthoz tartozó környezetek."
 ---
 
 <Definition title="Azonos számosságú halmazok" id="defininition.1.13">
@@ -26,6 +27,8 @@ title: A halmazok számossága
   A végtelen halmazok között is vannak különböző számosságok. A természetes,
   egész és racionális számok halmaza megszámlálhatóan végtelen, míg a valós
   számok halmaza nem megszámlálható.
+
+  ![A számosság lehet véges vagy végtelen, a végtelen pedig megszámlálható vagy megszámlálhatatlan.](/static/notes/G1/cardinalities.svg)
 </Note>
 
 <Theorem title="Racionális számok halmazának számossága" id="theorem.1.4.3">
@@ -55,6 +58,8 @@ title: A halmazok számossága
 
     Az átlók mentén haladva minden pozitív racionális számhoz természetes
     sorszám rendelhető. Az ismétlődő, nem egyszerűsített törteket kihagyjuk.
+
+    ![A pozitív racionális számok felsorolása a számlálók és nevezők rácsán, az átlók mentén.](/static/notes/G1/enumerating-rationals.svg)
   </Proof>
 </Theorem>
 
@@ -78,6 +83,8 @@ $$
   = (a-\varepsilon;a+\varepsilon)
   = \{x\in\mathbb R \mid |x-a|<\varepsilon\}.
 $$
+
+![Az a középpontú nyílt intervallum a számegyenesen, az a mínusz ε és a plusz ε végpontokkal.](/static/notes/G1/epsilon-neighborhood.svg)
 
 <Definition title="Alsó és felső korlát" id="definition.1.15">
   A felülről korlátos $H$ halmaz legkisebb felső korlátja: supremum, jele: $\sup

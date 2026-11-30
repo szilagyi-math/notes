@@ -1,8 +1,9 @@
 import Link from 'next/link';
+import type { ReactNode } from 'react';
 
 interface NotesChapterOverviewProps {
   sections: Array<{
-    title: string;
+    title: ReactNode;
     description: string;
     href: string;
   }>;
@@ -13,7 +14,7 @@ const NotesChapterOverview = ({ sections }: NotesChapterOverviewProps) => {
     <div className='grid grid-cols-1 gap-8 md:grid-cols-2 px-4 md:pl-8 xl:pr-8'>
       {sections.map(section => (
         <Link
-          key={section.title}
+          key={section.href}
           href={section.href}
           className='border rounded-xl p-4'
         >

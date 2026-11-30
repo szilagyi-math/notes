@@ -6,6 +6,7 @@ import Link from 'next/link';
 
 import type { Subject, NoteSlug } from 'common/types';
 import type { Metadata, NextPage } from 'next';
+import type { ReactNode } from 'react';
 import {
   NotesBottomNavigation,
   NotesChapterOverview,
@@ -15,6 +16,7 @@ import {
   SideNavigation,
 } from '@/components';
 import { MDXContent } from '@/components/mdx';
+import { NoteTitle } from '@/components/mdx/note-title';
 
 interface NotePageParams {
   subjectCode: Subject;
@@ -75,7 +77,7 @@ const NotesPage: NextPage<NotePageProps> = async props => {
     : `chapter.${sectionNumber}`;
 
   let subitems:
-    | { title: string; href: string; description: string }[]
+    | { title: ReactNode; href: string; description: string }[]
     | undefined = undefined;
 
   if (!note.parentRef) {
@@ -87,7 +89,7 @@ const NotesPage: NextPage<NotePageProps> = async props => {
         return a.ref.localeCompare(b.ref);
       })
       .map(d => ({
-        title: d.title,
+        title: <NoteTitle title={d.title} />,
         href: d.href,
         description: d.description || d.excerpt,
       }));
@@ -97,13 +99,13 @@ const NotesPage: NextPage<NotePageProps> = async props => {
   const nextNote = mathNotes.find(n => n.ref === note.nextRef);
   const prevItem = prevNote
     ? {
-        title: prevNote.title,
+        title: <NoteTitle title={prevNote.title} />,
         href: prevNote.href,
       }
     : undefined;
   const nextItem = nextNote
     ? {
-        title: nextNote.title,
+        title: <NoteTitle title={nextNote.title} />,
         href: nextNote.href,
       }
     : undefined;
@@ -133,7 +135,7 @@ const NotesPage: NextPage<NotePageProps> = async props => {
           <h1 className='mt-7'>
             {sectionNumber}
             <span className='ml-4' />
-            {note.title}
+            <NoteTitle title={note.title} />
           </h1>
           <MDXContent code={note.code} />
         </div>
@@ -157,7 +159,12 @@ const NotesPage: NextPage<NotePageProps> = async props => {
           breakpoint='lg'
           position='right'
         >
-          <NotesLocalToc items={note.localToc} />
+          <NotesLocalToc
+            items={note.localToc.map(item => ({
+              ...item,
+              title: <NoteTitle title={item.title} />,
+            }))}
+          />
         </SideNavigation>
       ) : (
         <div

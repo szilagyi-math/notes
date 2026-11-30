@@ -50,6 +50,10 @@ export default function sitemap(): MetadataRoute.Sitemap {
       })
       .flat(),
     // DETAILED SUBJECTS
+    {
+      url: `${BASE_URL}/subjects/G1F/`,
+      changeFrequency: 'monthly',
+    },
     ...subjects.map(
       code =>
         ({

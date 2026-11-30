@@ -1,5 +1,6 @@
 ---
 title: "Felkészülést segítő kérdések"
+description: "Ellenőrző kérdések a komplex számok alakjairól, műveleteiről és gyökeiről."
 noLocalToc: true
 ---
 

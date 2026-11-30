@@ -1,5 +1,6 @@
 ---
 title: Relációk, leképezések, függvények
+description: "Descartes-szorzat, ekvivalenciarelációk, függvények és inverz leképezések."
 ---
 
 <Definition title="Descartes szorzat" id="definition.1.6" >
@@ -50,11 +51,29 @@ title: Relációk, leképezések, függvények
   Legyen $A \neq \emptyset$, a $T \subset A \times A$ relációt ekvivalencia
   relációnak mondjuk, ha teljesülnek az alábbiak:
 
-  - **reflexivitás** -- $\forall A \in A$ esetén $(a; a) \in T$,
+  - **reflexivitás** -- $\forall a \in A$ esetén $(a; a) \in T$,
   - **szimmetria** -- ha $(a; b) \in T$, akkor $(b; a) \in T$,
   - **tranzitivitás** -- ha $(a; b) \in T$ és $(b; c) \in T$, akkor
     $(a; c) \in T$.
 </Definition>
+
+<Theorem title="Ekvivalenciaosztályok" id="theorem.1.2.1">
+
+Egy $A$ halmazon adott ekvivalenciareláció páronként diszjunkt, nem üres
+ekvivalenciaosztályokra bontja $A$-t. Két elem pontosan akkor tartozik
+ugyanabba az osztályba, ha relációban állnak egymással.
+
+</Theorem>
+
+<Example>
+
+Két természetes szám akkor tartozik ugyanabba az osztályba, ha hárommal
+osztva ugyanazt a maradékot adják. A három osztály maradéka rendre $0$, $1$
+és $2$.
+
+![A természetes számok három ekvivalenciaosztálya a hárommal való osztás maradéka szerint.](/static/notes/G1/remainder-classes.svg)
+
+</Example>
 
 <Example>
   Az egész számokon legyen $a \sim b$ pontosan akkor, ha $a$ és $b$ azonos
@@ -102,4 +121,14 @@ title: Relációk, leképezések, függvények
 
   hozzárendelés bijekció, mert $B$ minden elemének pontosan egy ősképe van.
   Inverze: $f^{-1}(a)=3$, $f^{-1}(b)=1$, $f^{-1}(c)=2$.
+</Example>
+
+<Example>
+
+Az $f:\mathbb R\to(0,\infty)$, $f(x)=e^x$ függvény bijektív. Inverze az
+$f^{-1}:(0,\infty)\to\mathbb R$, $f^{-1}(x)=\ln x$ függvény. Grafikonjaik
+az $y=x$ egyenesre nézve egymás tükörképei.
+
+![Az exponenciális és a logaritmusfüggvény grafikonja az y = x egyenesre tükrözve.](/static/notes/G1/exponential-and-logarithm.svg)
+
 </Example>

@@ -17,7 +17,7 @@ $a^n \rightarrow \begin{cases}       \;0,                & \text{ha } |a| < 1,  
 
 <BlueBox>
 
-$\sqrt[n]{a} \rightarrow 1$
+$\sqrt[n]{a} \rightarrow 1$, ha $a>0$.
 
 </BlueBox>
 

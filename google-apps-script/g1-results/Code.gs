@@ -8,6 +8,7 @@ const MAX_REQUESTS_PER_CODE_PER_MINUTE = 8;
 
 function doGet() {
   return HtmlService.createHtmlOutputFromFile('Index')
+    .addMetaTag('viewport', 'width=device-width, initial-scale=1')
     .setTitle('G1 eredmények')
     .setXFrameOptionsMode(HtmlService.XFrameOptionsMode.ALLOWALL);
 }
@@ -101,32 +102,32 @@ function allowRequest_(neptun) {
     Utilities.computeDigest(Utilities.DigestAlgorithm.SHA_256, neptun),
   ).slice(0, 24);
 
-  return incrementWithinLimit_(
-    'global:' + minute,
-    MAX_GLOBAL_REQUESTS_PER_MINUTE,
-  ) && incrementWithinLimit_(
-    'code:' + codeHash + ':' + minute,
-    MAX_REQUESTS_PER_CODE_PER_MINUTE,
-  );
-}
-
-function incrementWithinLimit_(key, limit) {
   const lock = LockService.getScriptLock();
+  lock.waitLock(3000);
 
   try {
-    lock.waitLock(3000);
     const cache = CacheService.getScriptCache();
-    const current = Number(cache.get(key) || 0);
+    const globalKey = 'global:' + minute;
+    const codeKey = 'code:' + codeHash + ':' + minute;
+    const counts = cache.getAll([globalKey, codeKey]);
+    const globalCount = Number(counts[globalKey] || 0);
+    const codeCount = Number(counts[codeKey] || 0);
 
-    if (current >= limit) {
+    if (globalCount >= MAX_GLOBAL_REQUESTS_PER_MINUTE) {
       return false;
     }
 
-    cache.put(key, String(current + 1), 90);
+    if (codeCount >= MAX_REQUESTS_PER_CODE_PER_MINUTE) {
+      cache.put(globalKey, String(globalCount + 1), 90);
+      return false;
+    }
+
+    cache.putAll({
+      [globalKey]: String(globalCount + 1),
+      [codeKey]: String(codeCount + 1),
+    }, 90);
     return true;
   } finally {
-    if (lock.hasLock()) {
-      lock.releaseLock();
-    }
+    lock.releaseLock();
   }
 }

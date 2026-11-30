@@ -74,15 +74,20 @@ export const mdx = () =>
                     set.add(id);
                   }
 
+                  const [, chapter, number] = id.split('.');
+                  const kind = node.name === 'Definition' ? 'Definíció' : 'Tétel';
                   localToc.push({
                     type: node.name === 'Definition' ? 'definition' : 'theorem',
-                    title,
+                    title: title || `${kind} ${chapter}.${number}`,
                     id,
                   });
                 }
               } else if (node.type === 'heading') {
-                // @ts-ignore
-                const value = node.children[0]?.value as string;
+                let title = '';
+                visit(node, ['text', 'inlineMath'], child => {
+                  if (child.type === 'text') title += child.value;
+                  if (child.type === 'inlineMath') title += `$${child.value}$`;
+                });
 
                 let id: string;
 
@@ -121,7 +126,7 @@ export const mdx = () =>
                   },
                 };
 
-                localToc.push({ type: 'heading', title: value, id });
+                localToc.push({ type: 'heading', title, id });
               }
             });
           };

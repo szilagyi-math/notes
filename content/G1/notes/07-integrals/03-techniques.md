@@ -174,7 +174,8 @@ $$
 <Example>
 
 Integráljuk az $f(x) = e^{2x} \cdot 3x^2$ függvényt.  
-A függvény egy **polinom** és egy **trigonometrikus függvény** szorzataként áll elő, ezért célszerű a parciális integrálás módszerét alkalmazni.  
+A függvény egy **polinom** és egy **exponenciális függvény** szorzata, ezért célszerű a parciális integrálás módszerét alkalmazni.
+
 Válasszuk meg az $f$ és $g$ függvényeket! Mivel a parciális integrálás során $f$ függvényt deriválni fogjuk, ezért legyen $f = 3x^2$, hiszen ez kétszeri differenciálása után konstans függvénnyé szelídül:
 $$
 \begin{array}{cc}
@@ -234,12 +235,12 @@ Exponenciális függvény és polinom szorzatának integrálását **táblázato
 
 A táblázat első oszlopába írjuk be a polinom függvényt, majd ezt annyiszor deriváljuk, ameddig az el nem tűnik. Az exponenciális függvényt pedig pontosan ugyanennyiszer integráljuk.
 
-| D                  | I                       |
-|:-------------------|:------------------------|
-| (Left 1) $3x^2$; | (Right 1) $e^{2x}$;   |
-| (Left 2) $6x$;   | (Right 2) $e^{2x}/2$; |
-| (Left 3) $6$;    | (Right 3) $e^{2x}/4$; |
-| (Left 4) $0$;    | (Right 4) $e^{2x}/8$; |
+| Deriválás | Integrálás | Szorzat a következő sor jobb oldali tagjával |
+| --- | --- | --- |
+| $3x^2$ | $e^{2x}$ | $+3x^2\cdot e^{2x}/2$ |
+| $6x$ | $e^{2x}/2$ | $-6x\cdot e^{2x}/4$ |
+| $6$ | $e^{2x}/4$ | $+6\cdot e^{2x}/8$ |
+| $0$ | $e^{2x}/8$ | |
 
 Az első oszlop első elemét szorozzuk össze a második oszlop második elemével, majd rendeljünk hozzá pozitív előjelet. Ezután az első oszlop második elemét szorozzuk össze a második oszlop harmadik elemével, majd rendeljünk hozzá negatív előjelet. Az első oszlop harmadik elemét pedig a második oszlop negyedik elemével szorozzuk össze, a szorzathoz most újra pozitív előjelet rendelünk. Az eredményeket összegezzük és hozzáadjuk a konstans tagot:
 $$
@@ -721,7 +722,7 @@ $$
 Az együtthatók összevetésével az alábbi egyenletrendszer írható fel:
 $$
 \left\{
-    \begin{array}{lll>{\quad}l}
+    \begin{array}{rcll}
       \phantom-0  & = & A + B + C + E                        & (x^5) \\
       -3          & = & -12A - 11B - 9C + D - 7E + F         & (x^4) \\
       \phantom-21 & = & 73A + 63B + 45C -9D + 18E - 7F       & (x^3) \\

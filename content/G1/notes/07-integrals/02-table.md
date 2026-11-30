@@ -13,7 +13,7 @@ $$
 |---|---|
 | $k$ | $kx$ |
 | $x^{\alpha}$ | $\dfrac{x^{\alpha+1}}{\alpha+1}$, $\alpha \ne -1$ |
-| $\dfrac{1}{x}$ | $\ln|x|$ |
+| $\dfrac{1}{x}$ | $\ln\lvert x\rvert$ |
 | $e^x$ | $e^x$ |
 | $a^x$ | $\dfrac{a^x}{\ln a}$ |
 | $\sin x$ | $-\cos x$ |

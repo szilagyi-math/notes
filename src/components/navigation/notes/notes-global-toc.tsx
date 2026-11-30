@@ -6,13 +6,14 @@ import { useSetAtom } from 'jotai';
 import Link from 'next/link';
 import { usePathname } from 'next/navigation';
 import { Fragment, useEffect } from 'react';
+import type { ReactNode } from 'react';
 
 interface NotesGlobalTocProps {
   items: Array<{
-    title: string;
+    title: ReactNode;
     href: string;
     subItems: Array<{
-      title: string;
+      title: ReactNode;
       href: string;
     }>;
   }>;

@@ -52,7 +52,7 @@ description: Integrálszámítás
 </Theorem>
 
 <Definition id="definition.3.20">
-  Ha $a_1 < b_1$, $a_2 < b_2$, \ldots, $a_n < b_n$, $a_i; b_i \in \Reals^n$,
+  Ha $a_1 < b_1$, $a_2 < b_2$, …, $a_n < b_n$, $a_i,b_i \in \Reals$,
   $i;j \in \{1;2;\ldots;n\}$, akkor az
   $$
     [a_1; b_1] \times [a_2; b_2] \times \cdots \times [a_n; b_n]
@@ -141,7 +141,7 @@ description: Integrálszámítás
 
   - a $d$ beosztáshoz tartozó alsó integrálközelítő összeg:
     $$
-      \underbar S(f; d) := \sum_{i = 1}^k \inf \{ f(I_i) \} \Vol I_i
+      \underline S(f; d) := \sum_{i = 1}^k \inf \{ f(I_i) \} \Vol I_i
       \text.
     $$
 
@@ -153,7 +153,7 @@ description: Integrálszámítás
 
   - a $d$ beosztáshoz tartozó oszcillációs összeg:
     $$
-      \Omega(f; d) = \underbar S(f; d) - \overline S(f; d)
+      \Omega(f; d) = \underline S(f; d) - \overline S(f; d)
       \text.
     $$
 
@@ -169,14 +169,14 @@ description: Integrálszámítás
   Legyen $d := \{ I_1; I_2; \ldots; I_k \}$ és
   $e := \{ J_1; J_2; \ldots; J_k \}$ az $I$ intervallum egy beosztása, ekkor
   ha $e$ finomabb beosztás mint $d$ igazak az alábbiak:
-  - $\underbar S(f; d) \leq \underbar S(f; e)$
+  - $\underline S(f; d) \leq \underline S(f; e)$
   - $\overline S(f; d) \geq \overline S(f; e)$
   - $\Omega(f; d) \leq \Omega(f; e)$
 </Statement>
 
 <Statement>
   Az $I$ tetszőleges $d_1$ és $d_2$ beosztása esetén
-  $\underbar S(f; d_1) \leq \overline S(f; d_2)$.
+  $\underline S(f; d_1) \leq \overline S(f; d_2)$.
 </Statement>
 
 <Note>
@@ -187,16 +187,16 @@ description: Integrálszámítás
 </Note>
 
 <Definition id="definition.3.23">
-  Az $\underbar S(f) := \sup \{ \underbar S(f; d) \}$, ahol $d$ beosztása
-  $I$-nek. Az $\underbar S(f)$-t alsó Darboux-integrálnak nevezzük.
+  Az $\underline S(f) := \sup \{ \underline S(f; d) \}$, ahol $d$ beosztása
+  $I$-nek. Az $\underline S(f)$-t alsó Darboux-integrálnak nevezzük.
 
-  Az $\overline S(f) := \inf \{ \overbar S(f; d) \}$, ahol $d$ beosztása
+  Az $\overline S(f) := \inf \{ \overline S(f; d) \}$, ahol $d$ beosztása
   $I$-nek. Az $\overline S(f)$-t felső Darboux-integrálnak nevezzük.
 </Definition>
 
 <Definition id="definition.3.24">
   Legyen $f: I \subset \Reals^n \to \Reals$ korlátos függvény. Az $f$ függvényt
-  Riemann-integrálhatónak mondjuk, ha $\underbar S(f) = \overline S(f)$. Ezt a
+  Riemann-integrálhatónak mondjuk, ha $\underline S(f) = \overline S(f)$. Ezt a
   közös értéket
   $$
     \int_I f(\rvec x) \dd \rvec x
@@ -213,8 +213,8 @@ description: Integrálszámítás
   $\forall \varepsilon > 0$ esetén létezik $\delta(\varepsilon) > 0$, hogy ha a
   $d$ beosztás finomsága kisebb $\delta(\varepsilon)$-nál
   ($\sigma(d) < \delta(\varepsilon)$), akkor
-  $\underbar S(f) - \underbar S(f; d) < \varepsilon$ és
-  $\overbar S(f; d) - \overbar S(f) < \varepsilon$.
+  $\underline S(f) - \underline S(f; d) < \varepsilon$ és
+  $\overline S(f; d) - \overline S(f) < \varepsilon$.
 </Theorem>
 
 <Theorem id="theorem.3.14">

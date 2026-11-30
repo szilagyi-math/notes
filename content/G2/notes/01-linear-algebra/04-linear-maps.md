@@ -242,7 +242,7 @@ description: Lineáris leképezések
     \in \mathcal M_{n \times m}$, $\rg \varphi = \rg \rmat A$.
 </Statement>
 
-<Theorem title="" id="theorem.1.9" >
+<Theorem title="Másik bázisra való áttérés mátrixa" id="theorem.1.9" >
   Legyen $\varphi: V \rightarrow V$ lineáris leképezés,
   $\{ \rvec b_1; \rvec b_2; \ldots; \rvec b_n \}$ és $\{ \hat{\rvec b}_1;
     \hat{\rvec b}_2; \ldots; \hat{\rvec b}_n \}$ bázisok $V$-ben. A
