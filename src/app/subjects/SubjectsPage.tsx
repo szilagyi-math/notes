@@ -8,8 +8,6 @@ import { Input, Label, RadioGroup } from '@/components';
 
 import type { ChangeEvent } from 'react';
 
-interface SubjectsPageProps {}
-
 const items: {
   title: string;
   value: string;
@@ -159,7 +157,7 @@ const semesterRadioItems = [
   },
 ];
 
-const SubjectsPage = ({ home = false }: { home?: boolean }) => {
+const SubjectsPage = () => {
   const [name, setName] = useState('');
   const [code, setCode] = useState('');
   const [semester, setSemester] = useState('0');
@@ -191,15 +189,11 @@ const SubjectsPage = ({ home = false }: { home?: boolean }) => {
 
   return (
     <div className='course-catalog'>
-      {home ? (
-        <section className='course-intro mx-4'>
-          <p className='course-intro-owner'>Szilágyi Brigitta</p>
-          <h1>BME matematika</h1>
-          <p>Jegyzetek, gyakorlófeladatok és letölthető tananyagok.</p>
-        </section>
-      ) : (
-        <h1 className='page-title mx-4'>Tantárgyak</h1>
-      )}
+      <section className='course-intro mx-4'>
+        <p className='course-intro-owner'>Szilágyi Brigitta</p>
+        <h1>BME matematika</h1>
+        <p>Jegyzetek, gyakorlófeladatok és letölthető tananyagok.</p>
+      </section>
 
       <h2 className='text-xl mt-4 border-b-2 py-2 mb-2 mx-4'>
         Szűrés
@@ -350,5 +344,3 @@ const SubjectsPage = ({ home = false }: { home?: boolean }) => {
 };
 
 export default SubjectsPage;
-
-export type { SubjectsPageProps };

@@ -1,5 +1,6 @@
 ---
 title: A számfogalom kiépítése
+description: "A Peano-axiómák, a számhalmazok bővítése és a valós számok axiómái."
 ---
 
 ## Peano axiómák
@@ -37,6 +38,8 @@ $$
   \qquad
   \mathbb Q^* = \mathbb R \setminus \mathbb Q.
 $$
+
+![Az egymásba ágyazott természetes, egész, racionális és valós számhalmazok.](/static/notes/G1/number-sets.svg)
 
 <Note>
   A **transzcendens** számok olyan irracionális valós számok, amelyek nem

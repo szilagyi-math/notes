@@ -27,6 +27,7 @@
     "focus-trap-react": "^11.0.4",
     "framer-motion": "^12.23.12",
     "jotai": "^2.13.1",
+    "katex": "0.16.21",
     "lucide-react": "^0.414.0",
     "mini-svg-data-uri": "^1.4.4",
     "next": "15.5.28",

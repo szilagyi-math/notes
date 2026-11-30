@@ -94,7 +94,6 @@ description: Szélsőértékszámítás
   $\rvec a \in \inner H$ pont valamely környezetében. Legyen továbbá az
   $\rvec a$ stacionárius pontja az $f$-nek és $Q: \Reals^n \to \Reals$ olyan
   kvadratikus forma, melynek mátrixa:
-  \def\arraystretch{1.5}
   $$
     \rmat Q(\rvec a) = \begin{bmatrix}
       \partial_1^2 f(\rvec a)          & \partial_1 \partial_2 f(\rvec a) & \cdots & \partial_1 \partial_n f(\rvec a) \\
@@ -148,7 +147,6 @@ description: Szélsőértékszámítás
   Tegyük fel, hogy az $f$ és $\rvec g_i$ függvények minden parciális deriváltja
   folytonos a $H$ halmazon. Ha az $f$ függvény az $\rvec a \in H_0$ pontban
   feltételes szélsőértéke van a $\rvec g(\rvec a) = \nvec$ feltétellel és a
-  \def\arraystretch{1.5}
   $$
     \rg \begin{bmatrix}
       \partial_1 g_1 (\rvec a) & \partial_2 g_1 (\rvec a) & \cdots & \partial_n g_1 (\rvec a) \\

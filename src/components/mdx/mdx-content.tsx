@@ -1,4 +1,5 @@
 import * as runtime from 'react/jsx-runtime';
+import { NoteTitle } from './note-title';
 
 import type { JSX } from 'react/jsx-runtime';
 
@@ -41,7 +42,7 @@ const MDXContent = ({ code }: MDXContentProps) => {
             <div className='border-l-4 border-red-600 pl-3 pr-2 py-1 bg-secondary-bg/35 my-5 *:last:mb-0 *:first:mt-0'>
               <h4 id={props.id}>
                 Definíció {`${chapter}.${section}`}
-                {props.title ? ` [ ${props.title} ]` : null}
+                {props.title && <> [ <NoteTitle title={props.title} /> ]</>}
               </h4>
               {props.children}
             </div>
@@ -54,7 +55,7 @@ const MDXContent = ({ code }: MDXContentProps) => {
             <div className='border-l-4 border-teal-600 pl-3 pr-2 py-2 bg-secondary-bg/35 my-5 *:last:mb-0 *:first:mt-0'>
               <h4 id={props.id}>
                 Tétel {`${chapter}.${section}`}
-                {props.title ? ` [ ${props.title} ]` : null}
+                {props.title && <> [ <NoteTitle title={props.title} /> ]</>}
               </h4>
               {props.children}
             </div>
@@ -62,7 +63,7 @@ const MDXContent = ({ code }: MDXContentProps) => {
         },
         Proof: (props: any) => (
           <div className='mt-4 border-t pt-2 *:last:mb-0 *:first:mt-0'>
-            <h4>Bizonyítás {props.title ? `[ ${props.title} ]` : null} </h4>
+            <h4>Bizonyítás {props.title && <>[ <NoteTitle title={props.title} /> ]</>}</h4>
             {props.children}
           </div>
         ),

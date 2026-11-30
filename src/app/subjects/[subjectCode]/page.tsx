@@ -4,6 +4,7 @@ import { data } from 'latex-docs';
 import { getHuDay, formatTimeRange } from '@/utils';
 import Link from 'next/link';
 import { ArrowUpRight, Download } from 'lucide-react';
+import RecommendedReading from '../RecommendedReading';
 
 import type { Metadata, NextPage, ResolvingMetadata } from 'next';
 
@@ -56,7 +57,7 @@ const SubjectsPage: NextPage<SubjectsPageProps> = async props => {
         className='notes-trail mx-4'
         aria-label='Tantárgy navigáció'
       >
-        <Link href='/subjects'>Tantárgyak</Link>
+        <Link href='/'>Kezdőlap</Link>
       </nav>
       <header className='mx-4 mb-5'>
         <h1 className='page-title'>{subject.name}</h1>
@@ -80,6 +81,14 @@ const SubjectsPage: NextPage<SubjectsPageProps> = async props => {
             </dd>
           </div>
         </dl>
+        {subjectCode === 'G1' && (
+          <a
+            className='mt-3 inline-block text-sm font-semibold underline transition-colors duration-300 hover:text-accent-9'
+            href='https://eduinfo.bme.hu/subjects/BMETE94BG01'
+          >
+            Hivatalos tantárgyadatlap (BME)
+          </a>
+        )}
       </header>
 
       <section
@@ -92,7 +101,7 @@ const SubjectsPage: NextPage<SubjectsPageProps> = async props => {
         >
           Tananyagok
         </h2>
-        <div className='course-grid'>
+        <div className='course-grid auto-rows-fr'>
           <a
             className='course-card'
             href={`/downloads/${subject.downloads.book.fileName}`}
@@ -135,22 +144,42 @@ const SubjectsPage: NextPage<SubjectsPageProps> = async props => {
               />
             </Link>
           )}
+          {subjectCode === 'G1' && (
+            <Link
+              className='course-card'
+              href='/subjects/G1/results'
+            >
+              <span className='course-card-title'>Eredmények megtekintése</span>
+              <ArrowUpRight
+                size={18}
+                aria-hidden='true'
+              />
+            </Link>
+          )}
+          {subjectCode === 'G1' && (
+            <a
+              className='course-card'
+              href='/static/G1/szobeli-minimumkerdesek.pdf'
+            >
+              <div>
+                <span className='course-card-title'>Szóbeli minimumkérdések</span>
+                <span className='course-card-meta'>Kidolgozott tételek (PDF)</span>
+              </div>
+              <Download
+                size={18}
+                aria-hidden='true'
+              />
+            </a>
+          )}
         </div>
       </section>
-
-      {subjectCode === 'G1' && (
-        <Link
-          className='mx-4 mb-4 inline-block font-semibold underline hover:text-accent-9'
-          href='/subjects/G1/results'
-        >
-          Eredmények megtekintése
-        </Link>
-      )}
 
       <h2 className='mx-4 text-xl mt-4 py-2 border-b-2'>Heti gyakorlatok</h2>
       <div className='p-4 overflow-x-auto'>
         <LectureTable subjectCode={subjectCode} />
       </div>
+
+      <RecommendedReading subject={subjectCode} />
 
       <h2 className='mx-4 text-xl mt-4 py-2 border-b-2'>
         Gyakorlati csoportok

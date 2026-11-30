@@ -35,6 +35,9 @@ importers:
       jotai:
         specifier: ^2.13.1
         version: 2.13.1(@types/react@19.1.12)(react@19.1.1)
+      katex:
+        specifier: 0.16.21
+        version: 0.16.21
       lucide-react:
         specifier: ^0.414.0
         version: 0.414.0(react@19.1.1)

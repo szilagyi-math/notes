@@ -5,6 +5,7 @@ import { rightAsideOpen } from '@/store';
 import clsx from 'clsx';
 import { useSetAtom } from 'jotai';
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
+import type { ReactNode } from 'react';
 import { flushSync } from 'react-dom';
 import { useMedia } from 'react-use';
 import { getTriggerId } from '../side-navigation';
@@ -12,7 +13,7 @@ import { getTriggerId } from '../side-navigation';
 interface NotesLocalTocProps {
   items: Array<{
     type: 'definition' | 'theorem' | 'heading';
-    title: string;
+    title: ReactNode;
     id: string;
   }>;
 }

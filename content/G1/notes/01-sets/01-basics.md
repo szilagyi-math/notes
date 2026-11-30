@@ -1,5 +1,6 @@
 ---
 title: Alapfogalmak, Alapműveletek
+description: "Halmazok megadása, részhalmazok, halmazműveletek és hatványhalmaz."
 ---
 
 Alapfogalmak:
@@ -80,6 +81,13 @@ A halmaz egy nem definiált alapfogalom:
     \end{align*}
   $$
 </Definition>
+
+## Halmazműveletek és logikai műveletek
+
+A tagság szempontjából az unió a logikai VAGY, a metszet az ÉS, a
+szimmetrikus különbség pedig a kizáró VAGY (XOR) megfelelője.
+
+![Az unió, a metszet és a szimmetrikus különbség Venn-diagramja a megfelelő logikai kapukkal.](/static/notes/G1/set-operations-logic.svg)
 
 <Definition title="Diszjunkt halmaz" id="definition.1.4" >
   Két halmaz diszjunkt, ha metszetük üreshalmaz.

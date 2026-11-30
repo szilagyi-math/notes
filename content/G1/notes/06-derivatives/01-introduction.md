@@ -266,6 +266,8 @@ $
   f^{-1}(f(x))=x.
 $
 
+![Az f függvény nyila I-ből J-be mutat, inverzének nyila J-ből I-be.](/static/notes/G1/inverse-map.svg)
+
 </Definition>
 
 <Theorem id="theorem.6.2">
@@ -276,7 +278,7 @@ Legyen $f: [a;b] \rightarrow \Reals$ szigorúan monoton, folytonos függvény $[
 
   - $[f(a), f(b)]$, ha szigorúan monoton növekvő,
 
-  - $[f(a), f(b)]$, ha szigorúan monoton csökkenő.
+  - $[f(b), f(a)]$, ha szigorúan monoton csökkenő.
 
 - $f$ invertálható.
 

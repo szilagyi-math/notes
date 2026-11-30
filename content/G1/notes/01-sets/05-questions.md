@@ -1,5 +1,6 @@
 ---
 title: "Felkészülést segítő kérdések"
+description: "Ellenőrző kérdések a halmazok, relációk és számhalmazok témaköréből."
 ---
 
 1. Mikor mondjuk, hogy egy halmaz jól definiált?

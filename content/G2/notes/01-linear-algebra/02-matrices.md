@@ -504,7 +504,7 @@ description: Mátrixok
   </Proof>
 </Statement>
 
-<Definition title="Kvadratikus és szinguláris mátrix" id="definition.1.22" >
+<Definition title="Reguláris és szinguláris mátrix" id="definition.1.22" >
   Egy kvadratikus (négyzetes) mátrixot **regulárisnak** mondunk, ha
   determinánsa nem zérus.
 

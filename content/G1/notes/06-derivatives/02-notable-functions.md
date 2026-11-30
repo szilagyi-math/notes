@@ -7,6 +7,8 @@ description: "Nevezetes függvények deriváltjai"
 
 ## Trigonometrikus függvények
 
+![A szinusz, koszinusz, tangens és kotangens geometriai jelentése az egységkörön.](/static/notes/G1/unit-circle.svg)
+
 Az egységkör $x$ szöghöz tartozó pontja $(\cos x;\sin x)$. A tangens és a kotangens az egységkör megfelelő érintőszakaszaival szemléltethető.
 
 |  $f(x)$  |                   $f'(x)$                    |
@@ -28,6 +30,8 @@ Az egységkör $x$ szöghöz tartozó pontja $(\cos x;\sin x)$. A tangens és a 
 <BlueBox>
 
 ## Hiperbolikus függvények
+
+![A hiperbolikus szinusz és koszinusz az egységhiperbolán.](/static/notes/G1/unit-hyperbola.svg)
 
 Az egységhiperbola pontjai $(\cosh x;\sinh x)$ alakban paraméterezhetők, és teljesítik a $\cosh^2x-\sinh^2x=1$ azonosságot.
 
