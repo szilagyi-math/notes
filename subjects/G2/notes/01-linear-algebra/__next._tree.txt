@@ -1,0 +1,11 @@
+:HL["/_next/static/chunks/1o0180x6x48sh.css","style"]
+:HL["/_next/static/chunks/11nxvin0jdsqb.css","style"]
+:HC["/",""]
+:HL["/static/bme-horizontal-hu.png","image"]
+:HL["/static/eu-szechenyi-mo.svg","image"]
+5:[["children",{"s":"__PAGE__","h":160}]]
+4:[["children",{"s":{"n":"noteSlug","t":"c","k":"01-linear-algebra","s":[]},"h":96,"c":"$Q5"}]]
+3:[["children",{"s":"notes","h":96,"c":"$Q4"}]]
+2:[["children",{"s":{"n":"subjectCode","t":"d","k":"G2","s":["G1","G1F"]},"h":96,"c":"$Q3"}]]
+1:[["children",{"s":"subjects","h":96,"c":"$Q2"}]]
+0:{"b":"wnYUoVjLsvATI7aRDN12f","t":{"t":{"s":"","h":80,"c":"$Q1"}}}

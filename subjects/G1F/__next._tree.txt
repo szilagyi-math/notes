@@ -1,0 +1,9 @@
+:HL["/_next/static/chunks/1o0180x6x48sh.css","style"]
+:HL["/_next/static/chunks/11nxvin0jdsqb.css","style"]
+:HC["/",""]
+:HL["/static/bme-horizontal-hu.png","image"]
+:HL["/static/eu-szechenyi-mo.svg","image"]
+3:[["children",{"s":"__PAGE__","h":160}]]
+2:[["children",{"s":"G1F","h":96,"c":"$Q3"}]]
+1:[["children",{"s":"subjects","h":96,"c":"$Q2"}]]
+0:{"b":"wnYUoVjLsvATI7aRDN12f","t":{"t":{"s":"","h":80,"c":"$Q1"}}}

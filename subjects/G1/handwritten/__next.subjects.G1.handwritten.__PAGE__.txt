@@ -1,0 +1,41 @@
+1:"$Sreact.fragment"
+2:"/_next/static/chunks/30yt4p_584p-s.js"
+3:"/_next/static/chunks/2ag_zovh626an.js"
+4:I[26933,["$2","$3"],""]
+5:I[90904,["$2","$3"],"default"]
+6:I[18267,["$2","$3"],"default"]
+7:I[3817,["$2","$3"],"GameOfLife"]
+18:"ViewportBoundary"
+19:I[58406,["$2","$3"],"$18"]
+1a:"MetadataBoundary"
+1b:I[58406,["$2","$3"],"$1a"]
+1c:"$Sreact.suspense"
+1d:I[12805,["$2","$3"],"IconMark"]
+:HL["/_next/static/chunks/1o0180x6x48sh.css","style"]
+:HL["/_next/static/chunks/11nxvin0jdsqb.css","style"]
+:HL["/static/bme-horizontal-hu.png","image"]
+:HL["/static/eu-szechenyi-mo.svg","image"]
+9:X
+c:X
+c:C
+11:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","div",null,{"className":"course-page","children":[["$","div",null,{"className":"mx-4 mt-6","children":["$","$L4",null,{"href":"/subjects/G1","className":"underline transition-colors duration-300 hover:text-accent-9","children":"← Vissza a G1 tárgyoldalra"}]}],["$","h1",null,{"className":"page-title mx-4","children":"Kézzel írt kidolgozások"}],["$","div",null,{"className":"p-4","children":["$","ul",null,{"className":"space-y-2","children":[["$","li","1",{"children":["$","a",null,{"href":"/downloads/G1-gyak-01-kezzel-irt-megoldas.pdf","target":"_blank","rel":"noreferrer","className":"underline transition-colors duration-300 hover:text-accent-9","children":["G1 ",1,". gyakorlat - kézzel írt kidolgozás"]}]}],["$","li","2",{"children":["$","a",null,{"href":"/downloads/G1-gyak-02-kezzel-irt-megoldas.pdf","target":"_blank","rel":"noreferrer","className":"underline transition-colors duration-300 hover:text-accent-9","children":["G1 ",2,". gyakorlat - kézzel írt kidolgozás"]}]}],["$","li","3",{"children":["$","a",null,{"href":"/downloads/G1-gyak-03-kezzel-irt-megoldas.pdf","target":"_blank","rel":"noreferrer","className":"underline transition-colors duration-300 hover:text-accent-9","children":["G1 ",3,". gyakorlat - kézzel írt kidolgozás"]}]}],["$","li","4",{"children":["$","a",null,{"href":"/downloads/G1-gyak-04-kezzel-irt-megoldas.pdf","target":"_blank","rel":"noreferrer","className":"underline transition-colors duration-300 hover:text-accent-9","children":["G1 ",4,". gyakorlat - kézzel írt kidolgozás"]}]}],["$","li","5",{"children":["$","a",null,{"href":"/downloads/G1-gyak-05-kezzel-irt-megoldas.pdf","target":"_blank","rel":"noreferrer","className":"underline transition-colors duration-300 hover:text-accent-9","children":["G1 ",5,". gyakorlat - kézzel írt kidolgozás"]}]}],["$","li","6",{"children":["$","a",null,{"href":"/downloads/G1-gyak-06-kezzel-irt-megoldas.pdf","target":"_blank","rel":"noreferrer","className":"underline transition-colors duration-300 hover:text-accent-9","children":["G1 ",6,". gyakorlat - kézzel írt kidolgozás"]}]}],["$","li","7",{"children":["$","a",null,{"href":"/downloads/G1-gyak-07-kezzel-irt-megoldas.pdf","target":"_blank","rel":"noreferrer","className":"underline transition-colors duration-300 hover:text-accent-9","children":["G1 ",7,". gyakorlat - kézzel írt kidolgozás"]}]}],"$L12","$L13","$L14","$L15"]}]}]]}],null,"$L16"]}],"p":"$@17","v":null,"s":"$9"}}]]
+f:[["children",{"s":"handwritten","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@10","v":"$c","s":"$9"},"c":"$Q11"}]]
+d:[["children",{"s":"G1","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@e","v":"$c","s":"$9"},"c":"$Qf"}]]
+a:[["children",{"s":"subjects","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@b","v":"$c","s":"$9"},"c":"$Qd"}]]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/1o0180x6x48sh.css","precedence":"next"}],["$","link","1",{"rel":"stylesheet","href":"/_next/static/chunks/11nxvin0jdsqb.css","precedence":"next"}],["$","script","script-0",{"src":"/_next/static/chunks/30yt4p_584p-s.js","async":true}],["$","script","script-1",{"src":"/_next/static/chunks/2ag_zovh626an.js","async":true}]],["$","html",null,{"lang":"hu","data-scroll-behavior":"smooth","children":["$","body",null,{"children":[["$","header",null,{"className":"site-header","children":["$","div",null,{"className":"site-header-inner","children":[["$","$L4",null,{"href":"/","aria-label":"BME Matematika – Kezdőlap","children":["$","img",null,{"className":"site-logo","src":"/static/bme-horizontal-hu.png","alt":"BME"}]}],["$","nav",null,{"aria-label":"Fő navigáció","children":["$","ul",null,{"children":[["$","li","/",{"children":["$","$L4",null,{"prefetch":true,"href":"/","children":"Kezdőlap"}]}],["$","li","/instructors",{"children":["$","$L4",null,{"href":"/instructors","children":"Oktatók"}]}],["$","li","/downloads",{"children":["$","$L4",null,{"prefetch":true,"href":"/downloads","children":"Letöltések"}]}]]}]}]]}]}],["$","main",null,{"id":"main","className":"_1C2zia_main","children":["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}],"notFound":[["$","$L7",null,{}],[]]}]}],["$","footer",null,{"className":"site-footer","children":["$","div",null,{"className":"site-footer-inner","children":[["$","div",null,{"children":[["$","a",null,{"href":"https://www.bme.hu/","children":"Budapesti Műszaki és Gazdaságtudományi Egyetem"}],["$","p",null,{"children":"Matematika · Szilágyi Brigitta"}],["$","a",null,{"href":"https://github.com/szilagyi-math/notes","children":"Forráskód a GitHubon"}]]}],["$","img",null,{"src":"/static/eu-szechenyi-mo.svg","alt":"Európai Unió és a Magyar Állam támogatásával"}]]}]}]]}]}]]}],"p":"$@8","v":null,"s":"$9"},"c":"$Qa"},"h":{"r":["$","$1","h",{"children":[null,["$","$L19",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L1b",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$1c",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Kézzel írt kidolgozások | Matematika G1"}],["$","meta","1",{"name":"description","content":"A Matematika G1 gyakorlatok kézzel írt kidolgozásai."}],["$","link","2",{"rel":"manifest","href":"/manifest.webmanifest"}],["$","link","3",{"rel":"icon","href":"/favicon.ico?favicon.3254bbvdvumky.ico","sizes":"16x16","type":"image/x-icon"}],["$","$L1d","4",{}]]}]}],null]}],null]}],"p":"$@1e","v":null,"s":"$9"}},"u":"$@1f","b":"wnYUoVjLsvATI7aRDN12f"}
+20:I[58406,["$2","$3"],"OutletBoundary"]
+12:["$","li","8",{"children":["$","a",null,{"href":"/downloads/G1-gyak-08-kezzel-irt-megoldas.pdf","target":"_blank","rel":"noreferrer","className":"underline transition-colors duration-300 hover:text-accent-9","children":["G1 ",8,". gyakorlat - kézzel írt kidolgozás"]}]}]
+13:["$","li","9",{"children":["$","a",null,{"href":"/downloads/G1-gyak-09-kezzel-irt-megoldas.pdf","target":"_blank","rel":"noreferrer","className":"underline transition-colors duration-300 hover:text-accent-9","children":["G1 ",9,". gyakorlat - kézzel írt kidolgozás"]}]}]
+14:["$","li","10",{"children":["$","a",null,{"href":"/downloads/G1-gyak-10-kezzel-irt-megoldas.pdf","target":"_blank","rel":"noreferrer","className":"underline transition-colors duration-300 hover:text-accent-9","children":["G1 ",10,". gyakorlat - kézzel írt kidolgozás"]}]}]
+15:["$","li","12",{"children":["$","a",null,{"href":"/downloads/G1-gyak-12-kezzel-irt-megoldas.pdf","target":"_blank","rel":"noreferrer","className":"underline transition-colors duration-300 hover:text-accent-9","children":["G1 ",12,". gyakorlat - kézzel írt kidolgozás"]}]}]
+16:["$","$L20",null,{"children":["$","$1c",null,{"name":"Next.MetadataOutlet","children":"$@21"}]}]
+9:300
+21:null
+1f:true
+9:C
+10:"$undefined"
+e:"$undefined"
+b:"$undefined"
+8:"$undefined"
+1e:"$undefined"
+17:"$undefined"
