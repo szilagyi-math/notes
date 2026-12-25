@@ -7,6 +7,14 @@ import { s } from 'velite';
 import type { Root } from 'mdast';
 import type { PluggableList } from 'unified';
 
+// Entry of the per-note table of contents. The MDX transformer stores the
+// list in `meta.data.localToc`, where the collection transform picks it up.
+export type LocalTocItem = {
+  type: 'definition' | 'theorem' | 'heading';
+  title: string;
+  id: string;
+};
+
 const remarkRemoveComments = () => (tree: Root) => {
   visit(tree, ['mdxFlowExpression'], (node, index, parent: any) => {
     if (node.value.match(/\/\*([\s\S]*?)\*\//g)) {
@@ -36,11 +44,7 @@ export const mdx = () =>
         /\.[^.]+$/,
         '',
       );
-      const localToc: Array<{
-        type: 'definition' | 'theorem' | 'heading';
-        title: string;
-        id: string;
-      }> = [];
+      const localToc: LocalTocItem[] = [];
 
       const set = new Set<string>();
 
@@ -151,7 +155,7 @@ export const mdx = () =>
           }
         );
 
-        meta.localToc = localToc;
+        meta.data.localToc = localToc;
 
         const minified = await minify(code.toString(), {
           module: true,

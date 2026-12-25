@@ -3,6 +3,7 @@ import { defineCollection, s } from 'velite';
 import { mdx, getSiblingRefs, mergeMetaTags } from '..';
 
 import type { NoteRef, NoteSlug, Subject } from 'common/types';
+import type { LocalTocItem } from '../transformer';
 
 // Collections
 const mathNotes = defineCollection({
@@ -50,12 +51,8 @@ const mathNotes = defineCollection({
       const parentRef =
         sectionCode === '00' ? null : `${subjectCode}-${chapterCode}-00`;
 
-      // TODO: Make this type-safe and also more elegant
-      const localToc = ctx.meta.localToc as Array<{
-        type: 'definition' | 'theorem' | 'heading';
-        title: string;
-        id: string;
-      }>;
+      // Filled in by the `code: mdx()` field above (see mdx/transformer)
+      const localToc = (ctx.meta.data.localToc ?? []) as LocalTocItem[];
 
       const slug: NoteSlug =
         sectionCode === '00' ? [chapter] : [chapter, section];
