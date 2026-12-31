@@ -33,7 +33,7 @@
     "next": "16.5.3",
     "react": "^19.1.1",
     "react-dom": "^19.1.1",
-    "react-qr-code": "^2.0.18",
+    "react-qr-code": "^2.2.0",
     "react-remove-scroll": "^2.7.1",
     "react-use": "^17.6.0"
   },
