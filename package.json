@@ -24,7 +24,7 @@
     "@radix-ui/react-slot": "^1.2.3",
     "camelize-ts": "^3.0.0",
     "clsx": "^2.1.1",
-    "focus-trap-react": "^11.0.4",
+    "focus-trap-react": "^12.0.4",
     "framer-motion": "^12.23.12",
     "jotai": "^2.13.1",
     "katex": "0.16.21",
